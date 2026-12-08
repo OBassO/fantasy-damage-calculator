@@ -57,6 +57,20 @@ const baseSkillDamageTable = {
 };
 
 const dungeonDebuffTable = {
+    //塔III 1-3F
+    dungeon123: {
+        damageLimit: 120,
+        attributeDamageLimit: 150,
+        toAttributeLimit: 100,
+        defense: 0,
+        attributeResistance: 70,
+        criticalResistance: 70,
+        TrinityResistance: 60,
+        finalDamageReduction: 97,
+        specialDamageReduction: 60,
+        Tenacity:563000
+    },
+
     //塔II 1-3F
     dungeon1: {
         damageLimit: 100,
@@ -408,7 +422,7 @@ const dungeonDebuffTable = {
     },
 
     //S15
-    dungeon20: {
+    dungeon200: {
         damageLimit: 200,
         attributeDamageLimit: 130,
         toAttributeLimit: 0,
